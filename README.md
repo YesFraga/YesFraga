@@ -13,7 +13,7 @@ I run a small junk removal company in Miami and a few family businesses. Over th
 - **Daily brief.** A chief manager bot collects status from every specialist bot each morning and night, then turns that into one short brief: what changed, what is still open, and a single decision for the owner. The same brief is mirrored on a shared tracker page, so the owner can see the open list in one place instead of checking each bot's chat.
 - **My own server (MASTER ALFRED).** A small cloud server I set up myself that connects the bots to my phone and my records. The core is live, and more pieces are still in progress.
 - **WhatsApp inbox (live, still growing).** I send a photo, receipt or voice note. The server transcribes it, works out which bot it's for, and logs it in the right Google Sheet.
-- **Business systems.** A GoHighLevel CRM (migrating from Workiz with the bots' help) and the company website.
+- **Business systems.** The company CRM (moving over from the old job software with the bots' help) and the company website.
 - **Safety.** A security bot audits the other bots weekly, backups run nightly, and secrets stay out of the chats.
 
 ### Design rules
